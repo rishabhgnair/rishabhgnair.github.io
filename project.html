@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Amazon Clone</title>
+  <style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #131921;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-logo span {
+  font-size: 14px;
+}
+
+.nav-search {
+  display: flex;
+  width: 50%;
+}
+
+.nav-search select,
+.nav-search input {
+  padding: 8px;
+  border: none;
+}
+
+.nav-search input {
+  width: 100%;
+}
+
+.nav-search button {
+  background: #febd69;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.cart {
+  font-weight: bold;
+}
+
+/* MENU */
+.menu {
+  background-color: #232f3e;
+  color: white;
+  padding: 10px;
+}
+
+.menu span {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  background: #e3e6e6;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text p {
+  font-size: 20px;
+}
+
+/* SHOP */
+.shop {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  background: #f3f3f3;
+}
+
+.card {
+  background: white;
+  width: 22%;
+  padding: 15px;
+}
+
+.card img {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.card p {
+  color: #007185;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <div class="nav-logo">amazon<span>.in</span></div>
+
+  <div class="nav-search">
+    <select>
+      <option>All</option>
+    </select>
+    <input type="text" placeholder="Search Amazon.in">
+    <button>🔍</button>
+  </div>
+
+  <div class="nav-links">
+    <div>Hello, Sign in<br><strong>Account & Lists</strong></div>
+    <div>Returns<br><strong>& Orders</strong></div>
+    <div class="cart">🛒 Cart</div>
+  </div>
+</header>
+
+<!-- ===== MENU BAR ===== -->
+<nav class="menu">
+  <span>☰ All</span>
+  <span>Fresh</span>
+  <span>Best Sellers</span>
+  <span>Mobiles</span>
+  <span>Today's Deals</span>
+  <span>Customer Service</span>
+  <span>Prime</span>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Smartphones</h1>
+    <p>Starting ₹6,499</p>
+  </div>
+</section>
+
+<!-- ===== SHOP SECTIONS ===== -->
+<section class="shop">
+  <div class="card">
+    <h3>Revamp your home in style</h3>
+    <img src="https://via.placeholder.com/200">
+    <p>Explore more</p>
+  </div>
+
+  <div class="card">
+    <h3>Bulk order discounts</h3>
+    <img src="https://via.placeholder.com/200">
+    <p>Up to 18% GST savings</p>
+  </div>
+
+  <div class="card">
+    <h3>Appliances for your home</h3>
+    <img src="https://via.placeholder.com/200">
+    <p>Up to 55% off</p>
+  </div>
+
+  <div class="card">
+    <h3>Starting ₹149 | Headphones</h3>
+    <img src="https://via.placeholder.com/200">
+    <p>Shop now</p>
+  </div>
+</section>
+
+</body>
+</html>
